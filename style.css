@@ -153,3 +153,4 @@ footer small { color: #b9d3c3; display: block; max-width: 60ch; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; }
 }
+@media (max-width: 430px) { .top .wrap { gap: .5rem; } .brand { font-size: 1rem; gap: .4rem; } .brand svg { width: 28px; height: 28px; } .top .btn.small { padding: .5rem .8rem; font-size: .9rem; } }
